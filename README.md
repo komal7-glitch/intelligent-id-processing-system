@@ -71,7 +71,7 @@ NumPy
 📁 Project Structure
 intelligent-id-processing
 │
-├── api.py
+├
 ├── scripts
 │   ├── extract_pan_fields.py
 │   ├── generate_pan.py
@@ -99,9 +99,9 @@ yolo task=detect mode=train model=yolov8n.pt data=pan_data.yaml epochs=30 imgsz=
 {
   "document_type": "PAN",
   "fields": {
-    "name": "VINEET KUMAR",
-    "pan_number": "ABCDE1234F",
-    "dob": "1994-08-21"
+   "name": "Nisha kumari",
+    "pan_number": "ABCDE2234G",
+    "dob": "2000-08-21"
   },
   "confidence": {
     "name": 0.96,
@@ -128,20 +128,7 @@ pip install -r requirements.txt
 
 ▶️ Running Extraction Script
 python scripts/extract_pan_fields.py
-
-🌐 Running API Server
-uvicorn api:app --reload
-
-📬 API Endpoint
-Extract PAN Fields
-POST /extract-pan
-
-Swagger Documentation
-http://127.0.0.1:8000/docs
-
 🧪 Sample Testing
-
-Upload PAN image via Swagger UI or API client.
 
 📈 Model Performance
 Component	Technique
@@ -169,10 +156,6 @@ Aadhaar extraction still under development
 Multi-document classification
 
 Real dataset training
-
-UI dashboard
-
-Cloud deployment
 
 Fraud detection
 
