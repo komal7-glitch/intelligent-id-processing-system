@@ -185,31 +185,4 @@ Komal Yadav
 AI / ML Engineer | Automation Engineer
 Python • Computer Vision • Deep Learning • OCR Systems
 
-⭐ How To Contribute
 
-Pull requests are welcome.
-For major changes, please open an issue first.
-
-📜 License
-
-This project is for educational and research purposes.
-
-💡 Optional Add-Ons You Can Add Later
-
-If you want resume-level polishing:
-
-Docker Support
-
-Streamlit UI
-
-Multi-document API
-
-CI/CD Pipeline
-
-If you want, I can also create:
-
-✅ requirements.txt
-✅ Dockerfile
-✅ Render deployment guide
-✅ Streamlit UI
-✅ Architecture Diagram
